@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+data/
+runs/
+runs_smoke/
+results_smoke/
+logs/
+*.ckpt
+
+# cluster (SLURM) job scripts and their outputs
+slurm/
+*.sbatch
+*.slurm
+slurm-*.out
+prh-proof-main/submit.sh
+
+# third-party paper (link to arXiv instead of redistributing)
+platonic_representation_hypothesis.pdf
